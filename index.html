@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schema editor</title>
+<script>
+// Runs before the first paint, so a dark page never flashes white.
+(function () {
+  var theme = null;
+  try { theme = localStorage.getItem('json-schema-editor.theme.v1'); } catch (e) { /* use the system's */ }
+  if (theme !== 'light' && theme !== 'dark') {
+    theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.dataset.theme = theme;
+})();
+</script>
+  <script type="module" crossorigin src="./assets/index-LTHe0k08.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B06qRXQL.css">
+</head>
+<body>
+<div id="app-root"></div>
+</body>
+</html>
