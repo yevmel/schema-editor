@@ -2,6 +2,8 @@
 
 A visual editor for JSON Schema that runs entirely in the browser.
 
+![Schema editor in light and dark mode](docs/screenshot.png)
+
 ## Features
 
 - Edit a schema as a tree or as JSON; each side updates the other.
